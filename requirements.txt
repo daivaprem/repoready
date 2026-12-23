@@ -1,0 +1,4 @@
+streamlit
+requests
+pathspec>=1.0
+pytest
